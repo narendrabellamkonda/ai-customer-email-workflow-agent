@@ -1,0 +1,2 @@
+# Minimal requirements (most of the code uses standard library)
+# Add any LLM client library you plan to use (openai, vertexai, etc.)
